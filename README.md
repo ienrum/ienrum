@@ -9,7 +9,7 @@
 
 - **쿡박스**: SNS 레시피에서 재료를 뽑아 장보기로 잇는 Expo RN 앱입니다. [Google Play](https://play.google.com/store/apps/details?id=kr.cookbox.app) · [소개](https://cookbox-kr.vercel.app/)
 - **Happy Flip · 앱 4종**: 직접 만든 게임으로 Google Play `1,058+` 다운로드를 넘겼고 RN 앱 4개를 운영했습니다. [Mossbeat](https://play.google.com/store/apps/details?id=com.thirtyprojects.mossbeat)
-- **북키베어 · 스터디 카피바라**: NestJS 백엔드에서 BullMQ 큐 분리로 외부 API p95 응답을 `235.1ms→99.6ms`로 줄였고, PostgreSQL advisory 잠금으로 탈퇴·완료 동시성 교착을 막았습니다. [흐름 데모](https://study-cat-flow-demo.vercel.app/)
+- **북키베어 · 스터디 카피바라**: NestJS 백엔드에서 BullMQ 큐 분리로 외부 API p95 응답을 `235.1ms→99.6ms`로 줄였고, PostgreSQL advisory 잠금으로 탈퇴·완료 동시성 교착을 막았습니다. [북키베어 GitHub](https://github.com/ienrum/bookbear) · [흐름 데모](https://study-cat-flow-demo.vercel.app/)
 - **오픈소스**: [TanStack Query #7260](https://github.com/TanStack/query/pull/7260) (TS 오버로드 수정 병합), [Picky PR 4건](https://github.com/nodak-v2/Nodak-FE/pulls?q=author%3Aienrum)
 
 #### 최근 글
